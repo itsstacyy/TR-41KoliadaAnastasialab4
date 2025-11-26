@@ -1,0 +1,14 @@
+C:\NASTYA\oop\lab4\StarWarsSystem\bin\Debug\net9.0\StarWarsSystem.exe
+C:\NASTYA\oop\lab4\StarWarsSystem\bin\Debug\net9.0\StarWarsSystem.deps.json
+C:\NASTYA\oop\lab4\StarWarsSystem\bin\Debug\net9.0\StarWarsSystem.runtimeconfig.json
+C:\NASTYA\oop\lab4\StarWarsSystem\bin\Debug\net9.0\StarWarsSystem.dll
+C:\NASTYA\oop\lab4\StarWarsSystem\bin\Debug\net9.0\StarWarsSystem.pdb
+C:\NASTYA\oop\lab4\StarWarsSystem\obj\Debug\net9.0\StarWarsSystem.GeneratedMSBuildEditorConfig.editorconfig
+C:\NASTYA\oop\lab4\StarWarsSystem\obj\Debug\net9.0\StarWarsSystem.AssemblyInfoInputs.cache
+C:\NASTYA\oop\lab4\StarWarsSystem\obj\Debug\net9.0\StarWarsSystem.AssemblyInfo.cs
+C:\NASTYA\oop\lab4\StarWarsSystem\obj\Debug\net9.0\StarWarsSystem.csproj.CoreCompileInputs.cache
+C:\NASTYA\oop\lab4\StarWarsSystem\obj\Debug\net9.0\StarWarsSystem.dll
+C:\NASTYA\oop\lab4\StarWarsSystem\obj\Debug\net9.0\refint\StarWarsSystem.dll
+C:\NASTYA\oop\lab4\StarWarsSystem\obj\Debug\net9.0\StarWarsSystem.pdb
+C:\NASTYA\oop\lab4\StarWarsSystem\obj\Debug\net9.0\StarWarsSystem.genruntimeconfig.cache
+C:\NASTYA\oop\lab4\StarWarsSystem\obj\Debug\net9.0\ref\StarWarsSystem.dll
